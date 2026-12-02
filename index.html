@@ -2,78 +2,308 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Knectly - Friends Meet. Games Begin.</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #f8eaff, #e5faff);
-      color: #49246b;
-      text-align: center;
-    }
-    header {
-      padding: 25px 15px;
-      background: white;
-    }
-    .logo {
-      font-size: 38px;
-      font-weight: bold;
-      color: #853bd1;
-    }
-    .mascot { font-size: 65px; margin: 20px; }
-    h1 { font-size: 34px; }
-    p { font-size: 17px; }
-    .games {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 15px;
-      padding: 25px;
-    }
-    .game {
-      background: white;
-      border-radius: 20px;
-      padding: 25px;
-      width: 145px;
-      box-shadow: 0 5px 15px #cbb5dc;
-      font-size: 18px;
-    }
-    button {
-      background: #873bd0;
-      color: white;
-      border: none;
-      padding: 15px 30px;
-      border-radius: 30px;
-      font-size: 17px;
-      cursor: pointer;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#21113F">
+<title>Knectly | Friends meet. Games begin.</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #21113F;
+  color: white;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #F6D77A;
+}
+
+.logo span {
+  color: #25D6CC;
+}
+
+.menu {
+  color: #ddd;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 20px 45px;
+  background: radial-gradient(ellipse at top, #54218D, #21113F 75%);
+}
+
+.mascot {
+  font-size: 78px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: clamp(34px, 8vw, 55px);
+  margin-bottom: 15px;
+}
+
+h1 span {
+  color: #25D6CC;
+}
+
+.tagline {
+  color: #F6D77A;
+  font-size: 19px;
+  margin-bottom: 13px;
+}
+
+.intro {
+  color: #ddd;
+  line-height: 1.7;
+  margin-bottom: 27px;
+}
+
+.btn {
+  display: inline-block;
+  border: none;
+  border-radius: 30px;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: bold;
+  background: #25D6CC;
+  color: #21113F;
+  cursor: pointer;
+  box-shadow: 0 0 20px #25D6CC66;
+  transition: transform .2s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 35px 7%;
+}
+
+.section-title {
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+.actions, .games {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.tile {
+  background: #39205B;
+  border: 1px solid #7952A0;
+  border-radius: 19px;
+  padding: 24px 12px;
+  text-align: center;
+}
+
+.emoji {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.tile h3, .game h3 {
+  margin-bottom: 8px;
+}
+
+.tile p {
+  color: #ccc;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.game {
+  background: linear-gradient(140deg, #54218D, #39205B);
+  border: 1px solid #7952A0;
+  border-radius: 18px;
+  padding: 23px 12px;
+  text-align: center;
+}
+
+.game .emoji {
+  font-size: 40px;
+}
+
+.coming {
+  color: #F6D77A;
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+.invite {
+  text-align: center;
+  background: #39205B;
+  border-radius: 20px;
+  padding: 30px 18px;
+  margin: 10px 7% 35px;
+}
+
+.invite h2 {
+  margin-bottom: 12px;
+}
+
+.invite p {
+  color: #ddd;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: #c9b9dd;
+  font-size: 13px;
+  border-top: 1px solid #493366;
+}
+
+@media (max-width: 420px) {
+  .section-title {
+    font-size: 21px;
+  }
+  header {
+    padding: 18px 5%;
+  }
+}
+</style>
 </head>
+
 <body>
-  <header>
-    <div class="logo">👑 Knectly</div>
-    <p>Friends meet. Games begin.</p>
-  </header>
 
-  <div class="mascot">🎮</div>
+<header>
+  <div class="logo">♛ Knect<span>ly</span></div>
+  <div class="menu">Play together ✨</div>
+</header>
 
-  <h1>Let's Play Together!</h1>
-  <p>Meet friends, play games, and make memories.</p>
+<main>
 
-  <button onclick="alert('Welcome to Knectly!')">
-    Get Started
+<div class="hero">
+  <div class="mascot">👑🎮</div>
+
+  <h1>Welcome to <span>Knectly</span></h1>
+
+  <div class="tagline">
+    Friends meet. Games begin.
+  </div>
+
+  <p class="intro">
+    Your friends. Your games. Your world.<br>
+    Let the fun bring us together!
+  </p>
+
+  <button class="btn"
+    onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">
+    Explore Games ✨
   </button>
+</div>
 
-  <h2>Choose Your Fun!</h2>
+<section>
+  <h2 class="section-title">
+    Let's Play Together 💜
+  </h2>
+
+  <div class="actions">
+
+    <div class="tile">
+      <div class="emoji">🎮</div>
+      <h3>Play Now</h3>
+      <p>Find your next favorite game.</p>
+    </div>
+
+    <div class="tile">
+      <div class="emoji">✨</div>
+      <h3>Create a Room</h3>
+      <p>Start a game with friends.</p>
+    </div>
+
+    <div class="tile">
+      <div class="emoji">🚪</div>
+      <h3>Join a Room</h3>
+      <p>Join friends with a room code.</p>
+    </div>
+
+    <div class="tile">
+      <div class="emoji">💕</div>
+      <h3>Friends</h3>
+      <p>Connect and play together.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="games">
+  <h2 class="section-title">
+    Discover Your Games 🌎
+  </h2>
 
   <div class="games">
-    <div class="game">🎲<br>Board Games</div>
-    <div class="game">🧠<br>Trivia</div>
-    <div class="game">💬<br>Word Games</div>
-    <div class="game">🏆<br>Challenges</div>
+
+    <div class="game">
+      <div class="emoji">🧩</div>
+      <h3>Puzzles</h3>
+      <div class="coming">Coming Soon</div>
+    </div>
+
+    <div class="game">
+      <div class="emoji">❓</div>
+      <h3>Trivia</h3>
+      <div class="coming">Coming Soon</div>
+    </div>
+
+    <div class="game">
+      <div class="emoji">♟️</div>
+      <h3>Strategy</h3>
+      <div class="coming">Coming Soon</div>
+    </div>
+
+    <div class="game">
+      <div class="emoji">🎲</div>
+      <h3>Board Games</h3>
+      <div class="coming">Coming Soon</div>
+    </div>
+
   </div>
+</section>
+
+<div class="invite">
+  <h2>Good Games. Great Friends. 💜</h2>
+  <p>
+    A world of fun is waiting.<br>
+    Come make new connections with Knectly!
+  </p>
+  <button class="btn"
+    onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">
+    Let's Play!
+  </button>
+</div>
+
+</main>
+
+<footer>
+  <div class="logo">♛ Knect<span>ly</span></div>
+  <p>Friends meet. Games begin.</p>
+  <p style="margin-top:12px">
+    © 2026 Knectly. Made for friends everywhere. 🌎
+  </p>
+</footer>
+
 </body>
 </html>
