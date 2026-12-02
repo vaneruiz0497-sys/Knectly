@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knectly - Friends Meet. Games Begin.</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f8eaff, #e5faff);
+      color: #49246b;
+      text-align: center;
+    }
+    header {
+      padding: 25px 15px;
+      background: white;
+    }
+    .logo {
+      font-size: 38px;
+      font-weight: bold;
+      color: #853bd1;
+    }
+    .mascot { font-size: 65px; margin: 20px; }
+    h1 { font-size: 34px; }
+    p { font-size: 17px; }
+    .games {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      padding: 25px;
+    }
+    .game {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      width: 145px;
+      box-shadow: 0 5px 15px #cbb5dc;
+      font-size: 18px;
+    }
+    button {
+      background: #873bd0;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-size: 17px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">👑 Knectly</div>
+    <p>Friends meet. Games begin.</p>
+  </header>
+
+  <div class="mascot">🎮</div>
+
+  <h1>Let's Play Together!</h1>
+  <p>Meet friends, play games, and make memories.</p>
+
+  <button onclick="alert('Welcome to Knectly!')">
+    Get Started
+  </button>
+
+  <h2>Choose Your Fun!</h2>
+
+  <div class="games">
+    <div class="game">🎲<br>Board Games</div>
+    <div class="game">🧠<br>Trivia</div>
+    <div class="game">💬<br>Word Games</div>
+    <div class="game">🏆<br>Challenges</div>
+  </div>
+</body>
+</html>
